@@ -31,6 +31,7 @@ def process_users(users):
     active_users = get_active_users(users)
 
     for user in active_users:
+        # Send welcome email to active users
         if user["email"] != "":
             send_welcome_email(user)
 
