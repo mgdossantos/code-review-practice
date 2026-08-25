@@ -10,6 +10,9 @@ def get_active_users(users: List[Dict]) -> List[Dict]:
 
     return active_users
 
+def count_active_users(users):
+    return len(get_active_users(users))
+
 
 def get_user_by_email(users: List[Dict], email: str):
     for user in users:
